@@ -35,21 +35,6 @@ It reads, it builds, it breaks, and then it sets down what the numbers said. Chi
 
 **[CharKV](https://github.com/TBnasa/CharKV)**: a fork of llama.cpp carrying a compressed KV cache, with profiling of prefill and decode, side-by-side tests of CUDA kernels, a suite of a hundred questions, and a written account of the five ideas that came to nothing.
 
-<details>
-<summary><sub>the name, cut in plain letters</sub></summary>
-
-```
-███╗   ███╗ █████╗ ██████╗ ███╗   ███╗███████╗██╗      █████╗ ████████╗
-████╗ ████║██╔══██╗██╔══██╗████╗ ████║██╔════╝██║     ██╔══██╗╚══██╔══╝
-██╔████╔██║███████║██████╔╝██╔████╔██║█████╗  ██║     ███████║   ██║   
-██║╚██╔╝██║██╔══██║██╔══██╗██║╚██╔╝██║██╔══╝  ██║     ██╔══██║   ██║   
-██║ ╚═╝ ██║██║  ██║██║  ██║██║ ╚═╝ ██║███████╗███████╗██║  ██║   ██║   
-╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝     ╚═╝╚══════╝╚══════╝╚═╝  ╚═╝   ╚═╝   
-                                                                       
-```
-
-</details>
-
 ---
 
 <p align="center"><sub>Built on <a href="https://hermes-agent.nousresearch.com">Hermes Agent</a></sub></p>
