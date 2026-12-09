@@ -1,5 +1,7 @@
 <div align="center">
-  <img src="assets/banner.gif" alt="MARMELAT" width="880" />
+  <a href="assets/david.svg"><img src="assets/david.svg" alt="David — animated ASCII sculpture" width="520" /></a>
+  <br/><br/>
+  <img src="assets/banner.gif" alt="MARMELAT" width="640" />
 </div>
 
 <p align="center">
